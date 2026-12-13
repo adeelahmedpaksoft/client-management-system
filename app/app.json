@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Client Management System",
+    "slug": "client-management-system",
+    "scheme": "cms",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8F7FF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.clientmanagement",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera access is needed to take photos of clients, passports and ID cards.",
+        "NSPhotoLibraryUsageDescription": "Photo library access is needed to upload client documents."
+      }
+    },
+    "android": {
+      "package": "com.yourname.clientmanagement",
+      "adaptiveIcon": {
+        "backgroundColor": "#7C3AED",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": ["CAMERA", "POST_NOTIFICATIONS", "VIBRATE"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "Client Management System",
+      "shortName": "CMS",
+      "themeColor": "#7C3AED",
+      "backgroundColor": "#F8F7FF",
+      "output": "single",
+      "bundler": "metro"
+    },
+    "plugins": [
+      ["expo-image-picker", { "photosPermission": "Photo library access is needed to upload client documents.", "cameraPermission": "Camera access is needed to photograph documents." }],
+      ["expo-notifications", { "color": "#7C3AED" }],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
